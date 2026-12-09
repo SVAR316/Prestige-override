@@ -9,5 +9,6 @@ public sealed class QuestStartOverrideConfig
 
     /// <summary>Expected player prestige level (0 for P1, 1 for P2, …). Optional.</summary>
     [JsonPropertyName("prestigeLevel")]
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     public int? PrestigeLevel { get; set; }
 }
